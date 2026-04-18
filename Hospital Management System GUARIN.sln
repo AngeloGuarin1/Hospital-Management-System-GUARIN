@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36203.30 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Hospital Management System GUARIN", "Hospital Management System GUARIN\Hospital Management System GUARIN.csproj", "{27FD0AE6-75FB-46D2-9262-5A93D936F0ED}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{27FD0AE6-75FB-46D2-9262-5A93D936F0ED}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{27FD0AE6-75FB-46D2-9262-5A93D936F0ED}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{27FD0AE6-75FB-46D2-9262-5A93D936F0ED}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{27FD0AE6-75FB-46D2-9262-5A93D936F0ED}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {70D2B2EA-4358-49C7-A831-043C7141E022}
+	EndGlobalSection
+EndGlobal
